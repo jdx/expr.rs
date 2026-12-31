@@ -60,6 +60,7 @@ jobs:
       # The version is only raised on the release branch, so a pull request is
       # compared with its base branch, and its title says how big the change may
       # be. The checkout is the merge commit, and its first parent is the base.
+      # Additions aren't reported under any title: they break nobody.
       #
       # The title comes from GitHub, not from the event: after changing it, it's
       # enough to repeat this job. If it's changed again later, the check before
