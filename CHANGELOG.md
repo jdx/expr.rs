@@ -1,11 +1,5 @@
 # Changelog
 
-
-### Features
-
-- Make the dependency tree optional ([#110](https://github.com/jdx/expr.rs/pull/110))
-
-
 ## [2.1.1] - 2026-12-19
 
 ### Bug Fixes
@@ -27,6 +21,12 @@
 - *(deps)* Update rust crates ([#156](https://github.com/jdx/expr.rs/pull/156))
 - *(deps)* Update rust crate indexmap to v2.15.0 ([#158](https://github.com/jdx/expr.rs/pull/158))
 
+
+## [2.1.0] - 2026-08-21
+
+### Features
+
+- Make the dependency tree optional ([#110](https://github.com/jdx/expr.rs/pull/110))
 
 ## [2.0.0] - 2026-08-19
 
