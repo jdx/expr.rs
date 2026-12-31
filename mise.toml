@@ -1,7 +1,5 @@
 [tools]
-"cargo:cargo-release" = "latest"
 "cargo:pest_fmt" = "latest"
-git-cliff = "latest"
 watchexec = "latest"
 "github:jdx/tak" = "0.0.20"
 
@@ -58,9 +56,4 @@ run = [
 run = [
   "cargo build --release --example expr-bench",
   "tak run --record",
-]
-
-[tasks.release]
-run = [
-  "cargo release -x",
 ]
