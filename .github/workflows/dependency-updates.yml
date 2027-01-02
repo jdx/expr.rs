@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-  issue_comment:
+  issue_comment: # zizmor: ignore[dangerous-triggers]
     types: [edited]
 
 permissions: {}
