@@ -1,3 +1,5 @@
+min_version = "2026.12.23"
+
 [tools]
 "cargo:pest_fmt" = "latest"
 watchexec = "latest"
@@ -57,3 +59,13 @@ run = [
   "cargo build --release --example expr-bench",
   "tak run --record",
 ]
+
+[upgrade_prs]
+extends = "git::https://github.com/jdx/workflows.git//upgrade-prs.toml"
+schedule = "friday"
+
+# Keep Go upgrades within the module major until jdx/mise#18236 is fixed.
+[upgrade_prs.groups.go-compat]
+dir = "compat"
+go = ["*"]
+automerge = false
